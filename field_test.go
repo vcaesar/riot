@@ -441,9 +441,14 @@ func dumpTerms(f *TermField) string {
 	var b bytes.Buffer
 	for i := range f.analyzedTerms {
 		tf := &f.analyzedTerms[i]
-		b.WriteString(string(tf.Term()) + ":" + strconv.Itoa(tf.Frequency()))
+		b.WriteString(string(tf.Term()))
+		b.WriteString(":")
+		b.WriteString(strconv.Itoa(tf.Frequency()))
 		for _, l := range tf.Locations {
-			b.WriteString("," + strconv.Itoa(l.Pos()) + "/" + strconv.Itoa(l.Start()))
+			b.WriteString(",")
+			b.WriteString(strconv.Itoa(l.Pos()))
+			b.WriteString("/")
+			b.WriteString(strconv.Itoa(l.Start()))
 		}
 		b.WriteString(" ")
 	}
