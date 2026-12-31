@@ -1,11 +1,13 @@
-# Contributing to Bluge
+# Contributing to Riot
 
-Bluge is an open source project.
+Riot is an open source project.
 
 Thank you for your contribution, we appreciate your help!
 
 ## Contributing code
 
-Portions of existing code are copyright Couchbase, Inc.
+Portions of existing code are copyright AtomAI.
 
-All new contributions should be copyright The Bluge Authors. New contributors should add an appropriate entry to the AUTHORS file at the root of the repository. All contributions must be distributed under the Apache License found in the LICENSE file.
+All new contributions should be copyright The AtomAI.
+New contributors should add an appropriate entry to the AUTHORS file at the root of the repository. 
+All contributions must be distributed under the Apache License found in the LICENSE file.
